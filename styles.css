@@ -27,7 +27,7 @@ button {
     margin-bottom: 20px;
 }
 button:disabled {
-    background-color: #999;
+    background-color: #DE5135;
     cursor: not-allowed;
 }
 .question-block {
@@ -41,14 +41,14 @@ button:disabled {
     display: block;
     padding: 10px;
     margin: 5px 0;
-    background-color: #f9f9f9;
+    background-color: #6975A7;
     border: 1px solid #eee;
     border-radius: 4px;
     cursor: pointer;
 }
 .status {
     padding: 10px;
-    background-color: #e9ecef;
+    background-color: #F28A31;
     border-radius: 4px;
     margin-bottom: 20px;
     text-align: center;
@@ -61,4 +61,5 @@ textarea {
     resize: vertical;
     margin-bottom: 15px;
 }
+
 .quiz-option input { margin-right: 10px; }
